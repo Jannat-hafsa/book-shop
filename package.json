@@ -1,8 +1,20 @@
 {
   "name": "clientside",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
+  "description": "This project is an Online Library Management System built using React.js, Redux, and Tailwind CSS. It allows users to browse, add, and manage books in an online library. The application includes a responsive UI and uses React Router for navigation.",
+  "homepage": "https://github.com/Dhaya3132/library_Management#readme",
+  "bugs": {
+    "url": "https://github.com/Dhaya3132/library_Management/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dhaya3132/library_Management.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "eslint.config.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -36,6 +48,6 @@
     "globals": "^15.9.0",
     "postcss": "^8.4.41",
     "tailwindcss": "^3.4.10",
-    "vite": "^5.4.1"
+    "vite": "^7.3.0"
   }
 }
